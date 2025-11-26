@@ -1,0 +1,55 @@
+# ==========================
+# Python (Backend)
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# ==========================
+# Node/React (Frontend)
+# ==========================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ==========================
+# Logs & Debugging
+# ==========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================
+# Environment & Security
+# ==========================
+.env
+.env.production
+.env.development
+
+# ==========================
+# Editor & OS Files
+# ==========================
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==========================
+# Project Specific Cleanup
+# ==========================
+setup_project.py
