@@ -1,7 +1,7 @@
 # Stock Intelligence Dashboard (HFT Terminal Edition)
 Hi! This is my submission for the Backend Developer Intern assignment.
 
-When I read the requirement for a "Financial Data Platform," I didn't want to just build a simple page that lists stock prices. I wanted to build something that feels like the tools used on a high-frequency trading floor—dark mode, low latency, and live data streaming.
+When I read the requirement for a 'Financial Data Platform', I didn't want to just build a simple page that lists stock prices. I wanted to build something that feels like the tools used on a high frequency trading floor dark mode, low latency, and live data streaming.
 
 ### What I Built
 This is a full-stack application that monitors real-time stock data for NIFTY 50 companies (Reliance, TCS, Infosys).
@@ -9,17 +9,17 @@ This is a full-stack application that monitors real-time stock data for NIFTY 50
 ## Key Features:
 Real-Time Data Feed: Instead of just using a standard REST API that requires page refreshes, I implemented WebSockets in Python. The prices tick live on the dashboard.
 
-HFT-Style Metrics: I implemented a custom "Order Imbalance" metric and a Volatility calculator to help traders spot buy/sell pressure.
+HFT-Style Metrics: I implemented a custom 'Order Imbalance' metric and a Volatility calculator to help traders spot buy/sell pressure.
 
 Interactive Charts: I used TradingView's Lightweight Charts library because it handles financial data rendering much better than standard Chart.js.
 
-AI Integration: A simple sentiment analysis engine that tags stocks as "Bullish" or "Bearish" based on moving averages.
+AI Integration: A simple sentiment analysis engine that tags stocks as 'Bullish' or 'Bearish'based on moving averages.
 
 ## Tech Stack & Decisions
 Here is what I used and why I chose it:
 
 ### Backend (Python & FastAPI)
-I chose FastAPI over Flask because I needed asynchronous handling (async/await) for the WebSockets. Flask is great, but FastAPI is faster for this kind of real-time data streaming.
+I chose FastAPI over Flask because I needed asynchronous handling for the WebSockets. Flask is great, but FastAPI is faster for this kind of real-time data streaming.
 
 Libraries: yfinance (Data), pandas (Calculations), numpy.
 
@@ -43,6 +43,7 @@ pip install -r requirements.txt
 
 # Run the server (Port 8000)
 uvicorn main:app --reload
+
 2. Start the Frontend
 Open a new terminal in the frontend/ folder:
 
