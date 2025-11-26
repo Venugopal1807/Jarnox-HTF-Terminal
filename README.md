@@ -1,4 +1,4 @@
-# Stock Intelligence Dashboard (HFT Terminal Edition)
+# Stock Intelligence Dashboard 
 Hi! This is my submission for the Backend Developer Intern assignment.
 
 When I read the requirement for a 'Financial Data Platform', I didn't want to just build a simple page that lists stock prices. I wanted to build something that feels like the tools used on a high frequency trading floor dark mode, low latency, and live data streaming.
